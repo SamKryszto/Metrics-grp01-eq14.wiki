@@ -1,0 +1,54 @@
+## Nos répertoires GitHub  
+
+[Lien vers le repo GitHub](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23)
+  
+[Lien vers le projet GitHub](https://github.com/users/SamKryszto/projects/1)
+
+
+## Création d’un projet et du tableau Kanban dans GitHub 
+
+Lien de la doc expliquant le choix des colonnes Kanban 
+
+Lien de la doc expliquant le choix des automatisations 
+
+## Création des étiquettes 
+
+Lien de la doc expliquant le choix des étiquettes 
+
+## Ajout de modèles  
+
+Lien de la doc expliquant le choix des modèles Issue 
+
+Lien de la doc expliquant le choix des modèles Pull Request 
+
+## Création des milestones 
+
+Lien de la doc expliquant le choix des milestones 
+
+##Politiques de branches  
+
+Lien de la doc expliquant le choix de la politique de branche 
+
+## Création de l’application 
+
+Lien de la doc expliquant le choix des technologies utilisées pour l’API 
+
+## Métriques Kanban  
+
+Lien de la doc expliquant le choix des métriques Kanban et leur calcul 
+
+## Métriques “pull-request”  
+
+Lien de la doc expliquant le choix des métriques PR et leur calcul 
+
+## Base de données 
+
+Lien de la doc expliquant le choix la DB et le lien avec l’API 
+
+## Métrique de visualisation 
+
+Lien de la doc expliquant le calcul et les utilisations de la métrique de visualisation 
+
+## Tests et démonstration  
+
+Lien de la doc expliquant le choix de votre suite de test 
