@@ -31,7 +31,7 @@
 
 ## Création de l’application 
 
-[Lien de la doc expliquant le choix des technologies utilisées pour l’API] 
+[Lien de la doc expliquant le choix des technologies utilisées pour l’API](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Cr%C3%A9ation-de-l'application)
 
 ## Métriques Kanban  
 
