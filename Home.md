@@ -25,9 +25,9 @@
 
 [Lien de la doc expliquant le choix des milestones](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Milestones)
 
-##Politiques de branches  
+## Politiques de branches  
 
-[Lien de la doc expliquant le choix de la politique de branche] 
+[Lien de la doc expliquant le choix de la politique de branche](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Politique-de-branches)
 
 ## Création de l’application 
 
