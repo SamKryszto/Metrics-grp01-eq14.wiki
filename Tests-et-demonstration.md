@@ -1,4 +1,4 @@
-# Tests et demonstration
+## Description
 
 Les tests implémentés pour cette itération sont des tests unitaires. Le module qui a été testé est [github.js](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/blob/main/app/src/services/github.js) car c'est sur celui-ci ou notre logique pour récupérer et calculer les métriques a été faite.
 
