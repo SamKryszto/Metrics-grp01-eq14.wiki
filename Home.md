@@ -35,7 +35,7 @@
 
 ## Métriques Kanban  
 
-[Lien de la doc expliquant le choix des métriques Kanban et leur calcul] 
+[Lien de la doc expliquant le choix des métriques Kanban et leur calcul](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/M%C3%A9triques-KANBAN) 
 
 ## Métriques “pull-request”  
 
