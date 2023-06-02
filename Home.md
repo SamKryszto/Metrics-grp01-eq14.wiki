@@ -47,7 +47,7 @@
 
 ## Métrique de visualisation 
 
-[Lien de la doc expliquant le calcul et les utilisations de la métrique de visualisation] 
+[Lien de la doc expliquant le calcul et les utilisations de la métrique de visualisation](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/M%C3%A9trique-de-visualisation)
 
 ## Tests et démonstration  
 
