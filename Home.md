@@ -23,7 +23,7 @@
 
 ## Création des milestones 
 
-[Lien de la doc expliquant le choix des milestones] 
+[Lien de la doc expliquant le choix des milestones](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Milestones)
 
 ##Politiques de branches  
 
