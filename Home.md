@@ -13,7 +13,7 @@
 
 ## Création des étiquettes 
 
-[Lien de la doc expliquant le choix des étiquettes] 
+[Lien de la doc expliquant le choix des étiquettes](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Cr%C3%A9ation-des-%C3%A9thiquettes)
 
 ## Ajout de modèles  
 
