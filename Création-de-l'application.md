@@ -29,6 +29,8 @@ Pour accéder aux informations en rapport avec notre repo et projet GitHub, nous
 
 - docker-compose up --build
 
-4. L'application web se trouve à [http://localhost:3000/](http://localhost:3000/) 
+4. L'application web (en utilisant Swagger) se trouve à [http://localhost:3000/docs](http://localhost:3000/docs) 
+
+- On peut utiliser les paths utilisés dans le swagger pour faire des requetes directement
 
 
