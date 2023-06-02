@@ -39,7 +39,7 @@
 
 ## Métriques “pull-request”  
 
-[Lien de la doc expliquant le choix des métriques PR et leur calcul] 
+[Lien de la doc expliquant le choix des métriques PR et leur calcul](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/M%C3%A9triques-Pull-Request)
 
 ## Base de données 
 
