@@ -17,7 +17,7 @@
 
 ## Ajout de modèles  
 
-[Lien de la doc expliquant le choix des modèles Issue] 
+[Lien de la doc expliquant le choix des modèles Issue](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Mod%C3%A8les-:-Issue)
 
 [Lien de la doc expliquant le choix des modèles Pull Request] 
 
