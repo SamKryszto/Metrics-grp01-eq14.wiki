@@ -51,4 +51,4 @@
 
 ## Tests et démonstration  
 
-[Lien de la doc expliquant le choix de votre suite de test] 
+[Lien de la doc expliquant le choix de votre suite de test](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/blob/main/wiki/Tests.md)
