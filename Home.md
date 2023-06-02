@@ -43,7 +43,7 @@
 
 ## Base de données 
 
-[Lien de la doc expliquant le choix la DB et le lien avec l’API] 
+[Lien de la doc expliquant le choix la DB et le lien avec l’API](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Base-de-donn%C3%A9es)
 
 ## Métrique de visualisation 
 
