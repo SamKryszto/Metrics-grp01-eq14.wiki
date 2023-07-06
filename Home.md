@@ -41,6 +41,10 @@
 
 [Lien de la doc expliquant le choix des métriques PR et leur calcul](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/M%C3%A9triques-Pull-Request)
 
+## Métriques CI  
+
+[Lien de la doc expliquant le choix des métriques d'intégration continue et leur calcul]()
+
 ## Base de données 
 
 [Lien de la doc expliquant le choix la DB et le lien avec l’API](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Base-de-donn%C3%A9es)
