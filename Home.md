@@ -52,3 +52,7 @@
 ## Tests et démonstration  
 
 [Lien de la doc expliquant le choix de votre suite de test](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Tests-et-demonstration)
+
+## Déploiement
+
+[Lien de la doc expliquant le déploiement](https://github.com/SamKryszto/Metrics-grp01-eq14/wiki/Pipeline-de-d%C3%A9ploiement)
