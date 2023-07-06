@@ -43,7 +43,7 @@
 
 ## Métriques CI  
 
-[Lien de la doc expliquant le choix des métriques d'intégration continue et leur calcul]()
+[Lien de la doc expliquant le choix des métriques d'intégration continue et leur calcul](https://github.com/SamKryszto/Metrics-grp01-eq14/wiki/M%C3%A9triques-CI)
 
 ## Base de données 
 
