@@ -8,7 +8,7 @@ Nous utilisons plusieurs repositoires Docker Hub pour gérer indépendamment les
 - samkryszto/pgadmin
 - samkryszto/postgres
 
-Pour tirer une image de Docker Hub. Il suffit d'avoir Docker installé sur son poste de travail. Dans le CLI, pour tirer la version :latest de metrics-app, faites la commande
+Pour tirer une image de Docker Hub, il suffit d'avoir Docker installé sur son poste de travail. Dans le CLI, pour tirer la version :latest de metrics-app, faites la commande
 
 docker pull samkryszto/metrics-app
 
