@@ -64,5 +64,5 @@
 ## Déploiement avec Kubernetes
 [Lien de la doc expliquant le déploiement automatisé avec Kubernetes](https://github.com/SamKryszto/Metrics-grp01-eq14/wiki/Deploiement-(Kubernetes))
 
-## Graphana - Dashboards
-[Lien de la doc expliquant les dashboards de Graphana](https://github.com/SamKryszto/Metrics-grp01-eq14/wiki/Graphana-%E2%80%90-Dashboards)
+## Grafana - Dashboards
+[Lien de la doc expliquant les dashboards de Grafana](https://github.com/SamKryszto/Metrics-grp01-eq14/wiki/Graphana-%E2%80%90-Dashboards)
